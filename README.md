@@ -2,7 +2,7 @@
 
 A simple chrome extension to view the elevation of street view panoramas. Note that this only works if the elevation is indeed available for the given panorama. Most official and third party coverages have elevation with a few exceptions (the old roof rack pickup truck coverage in Kenya doesn't have elevation data, other than this I haven't been able to find any more elevation-less coverage, even obscure trekkers seem to have it).
 
-\[screenshot\]
+<img width="390" height="166" alt="image" src="https://github.com/user-attachments/assets/eaa299b1-c3da-4d96-a4b9-6732f7df9f44" />
 
 **Installation**
 
